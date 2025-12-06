@@ -1,0 +1,48 @@
+.page-header {
+    background-color: #f4f4f4;
+    padding: 40px 0;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 40px;
+}
+
+.page-header h1 {
+    margin-bottom: 10px;
+}
+
+.breadcrumb {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.content-section {
+    padding-bottom: 50px;
+}
+
+.about-block {
+    margin-bottom: 40px;
+}
+
+.about-block h2 {
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.about-block h2::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 3px;
+    background-color: var(--primary-color);
+}
+
+.mission-list {
+    list-style: disc;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.mission-list li {
+    margin-bottom: 10px;
+}
